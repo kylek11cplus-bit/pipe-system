@@ -1,0 +1,34 @@
+# Исполняемые файлы
+*.exe
+*.dll
+
+# Временные файлы
+*.tmp
+*.temp
+speed_test_temp.dat
+
+# Системные файлы Windows
+Thumbs.db
+desktop.ini
+*.lnk
+
+# Рабочие файлы
+pipes.json
+downloads/
+
+# Папка Send (архивы)
+Send/
+*.rar
+*.zip
+
+# Батники и вспомогательные файлы
+*.bat
+*.syso
+*.rc
+icon.ico
+
+# Текстовые заметки  
+*.txt
+
+# Тестовые файлы
+test_*.go
